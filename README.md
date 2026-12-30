@@ -8,7 +8,9 @@ Solutions are organized in the same order as the uploaded **Top 50 Python Interv
 |---:|---|---|---|---|
 | 1 | [Leap Year](day-01/question-01-leap-year/README.md) | Loops | Easy | Completed |
 | 2 | [Fizz Buzz Program](day-01/question-02-fizz-buzz/README.md) | Loops | Easy | Completed |
+| 3 | [Greatest of Three Numbers](day-02/question-03-greatest-of-three/README.md) | Loops | Easy | Completed |
+| 4 | [Factorial](day-02/question-04-factorial/README.md) | Loops | Medium | Completed |
 
-Each problem folder contains a Python solution and a README with the original practice link, approach, complexity, and examples.
+Each problem folder contains a Python solution and a README with the approach, complexity, and examples.
 
 **Daily target:** 2 questions.
